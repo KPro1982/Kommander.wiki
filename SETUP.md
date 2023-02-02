@@ -1,6 +1,6 @@
 # Initial Setup
 
-Kommander has a number of options that must be set up the first time it is used.
+Kommander has a number of options that must be set up the first time it is used. You should only need to perform these steps once.
 
 To begin, launch Kommander
 
