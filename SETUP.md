@@ -12,6 +12,17 @@ Users with a standard installation of Steam on their C: Drive will see an initia
 
 Kommander searches the registry for the Dayz entries in order to populate these fields. In most cases, the fields will populate automatically and will be correct. But it is possible for Kommander to get a folder location wrong. It is important that you check to make sure that the folder locations are correct for your system as Kommander will not work if these locations are incorrect. You can hit the "..." by each folder location to select the correct folder.
 
+## Overview
+* Mod Source Folder - The subfolder where you keep your source code.
+* Packed Mod Folder - The subfolder where you keep the packed pbo of your mod.
+* Archive Folder    - The subfolder where you keep the archive files for your mods.
+* Game Folder       - This is where you have installed DayZ
+* Server Folder     - This is the folder that you use for the server. Typically the SAME as the DayZ game folder.
+* Profiles Folder   - This is your server profile folder which should be a subfolder of your server folder.
+* Workbench Folder  - This is where workbench is installed.
+* Source Data Folder - This is where you unpacked the DayZ game files. It is almost always P:\.
+* Addons Folder      - This is the folder where you keep the addons for your mod. It is typically the !workshop folder.
+
 ### Server and Game Folders
 
 Workbench requires that you use dayzdiag_x64.exe as both the server and the client.  Workbench's debugging features will not work unless you use the diag exe.  Dayzdiag_x64.exe resides in the DayZ game folder. Both the server and the game instances of dayzdiag_x64 must have access to the mods that you are developing and any additional mods that you need to include at launch.  For this reason, I recommend that you use the DayZ game folder as both your game folder and your server folder. The default is setup in this way.
