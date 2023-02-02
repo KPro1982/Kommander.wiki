@@ -1,0 +1,26 @@
+# Kommander has a number of options that must be set up the first time it is used.
+
+To begin, launch Kommander
+
+## Folder Setup
+
+Users with a standard installation of Steam on their C: Drive will see an initial setup dialog that looks like the image below. 
+
+![image](https://user-images.githubusercontent.com/44187035/216180319-49e09113-c478-439f-9a17-06974ee45ffb.png)
+
+Kommander searches the registry for the Dayz entries in order to populate these fields. In most cases, the fields will populate automatically and will be correct. But it is possible for Kommander to get a folder location wrong. It is important that you check to make sure that the folder locations are correct for your system as Kommander will not work if these locations are incorrect. You can hit the "..." by each folder location to select the correct folder.
+
+### Server and Game Folders
+
+Workbench requires that you use dayzdiag_x64.exe as both the server and the client.  Workbench's debugging features will not work unless you use the diag exe.  Dayzdiag_x64.exe resides in the DayZ game folder. Both the server and the game instances of dayzdiag_x64 must have access to the mods that you are developing and any additional mods that you need to include at launch.  For this reason, I recommend that you use the DayZ game folder as both your game folder and your server folder. The default is setup in this way.
+
+![image](https://user-images.githubusercontent.com/44187035/216185059-ae8ea8a1-2545-4652-9784-f9dd0d1320d5.png)
+
+If you have been developing using a separate server folder and want to switch to using the dayz foldder as the server folder, you will need to copy the mission folder, key folder, and the serverDZ.cfg from your server folder into the dayz game folder. However, if you **do not** make any special edits to these files Kommander can copies these for you. This is discussed at a later step below.
+
+### Profile Folder
+
+The profile folder is where the server will write the log files. It is also the location that mods will use to write server-side config and data files. 
+As shown in green above, the profile folder must be a subfolder of the server folder. If you elect to make your server folder different from your game folder, you will need to change your profiles folder location also.
+
+
