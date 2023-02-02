@@ -35,9 +35,15 @@ This location must match the location set in workbench's options.
 
 ### Mod Source & Packed Folders
 
-Kommander expects your source code and packed pbo's to be kept in separate subfolders.  
+Kommander expects your source code and packed pbo's to be kept in separate subfolders. You use the ... to create / select the appropriate folder.
 
 ![image](https://user-images.githubusercontent.com/44187035/216219491-c25a696a-9ac5-4894-81dd-9e422223ac59.png)
 
+### Archive Folder
 
-![image](https://user-images.githubusercontent.com/44187035/216219208-187bb1a8-62e1-47e5-bccb-5c04d12c55aa.png)
+If you use the archiving feature, you must use the ... to create / select the appropriate folder.  This is where Kommander will save the zip files for your mods. The archives are organized into subfolders based on your mod's name.
+
+![image](https://user-images.githubusercontent.com/44187035/216220189-337b5d3c-94c6-4978-ba36-694ab07e1f13.png)
+
+
+
