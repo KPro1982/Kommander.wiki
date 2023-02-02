@@ -2,7 +2,7 @@
 
 Kommander is laid out in a tabbed "wizard" format. When you first create a mod you generally start on the first tab on the left and flow through to the right until you get to the launch tab.
 
-![image](https://user-images.githubusercontent.com/44187035/216222570-e1f0d930-cdf2-4fc2-ad0f-4ef53dd5ed87.png)
+![image](https://user-images.githubusercontent.com/44187035/216222937-79044ea8-e471-4138-8cee-d089f9addf3f.png)
 
 
 ## Overview of Tabs
