@@ -25,4 +25,19 @@ If you have been developing using a separate server folder and want to switch to
 The profile folder is where the server will write the log files. It is also the location that mods will use to write server-side config and data files. 
 As shown in green above, the profile folder must be a subfolder of the server folder. If you elect to make your server folder different from your game folder, you will need to change your profiles folder location also.
 
+### Source Data Folder
 
+The source data folder is almost always P:\.  It is the location where you unpacked the game data.  
+
+![image](https://user-images.githubusercontent.com/44187035/216218270-f970c6ea-1b27-400d-901a-08ab35d21745.png)
+
+This location must match the location set in workbench's options. 
+
+### Mod Source & Packed Folders
+
+Kommander expects your source code and packed pbo's to be kept in separate subfolders.  
+
+![image](https://user-images.githubusercontent.com/44187035/216219491-c25a696a-9ac5-4894-81dd-9e422223ac59.png)
+
+
+![image](https://user-images.githubusercontent.com/44187035/216219208-187bb1a8-62e1-47e5-bccb-5c04d12c55aa.png)
