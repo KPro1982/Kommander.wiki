@@ -1,6 +1,6 @@
 # Layout
 
-Kommander is laid out in a tabbed "wizard" format. When you first create a mod you generally start on the first tab and flow through until you get to the launch tab.
+Kommander is laid out in a tabbed "wizard" format. When you first create a mod you generally start on the first tab on the left and flow through to the right until you get to the launch tab.
 
 ![image](https://user-images.githubusercontent.com/44187035/216222570-e1f0d930-cdf2-4fc2-ad0f-4ef53dd5ed87.png)
 
