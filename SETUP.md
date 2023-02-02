@@ -23,6 +23,7 @@ Kommander searches the registry for the Dayz entries in order to populate these 
 * Source Data Folder - This is where you unpacked the DayZ game files. It is almost always P:\.
 * Addons Folder      - This is the folder where you keep the addons for your mod. It is typically the !workshop folder.
 
+## Details
 ### Server and Game Folders
 
 Workbench requires that you use dayzdiag_x64.exe as both the server and the client.  Workbench's debugging features will not work unless you use the diag exe.  Dayzdiag_x64.exe resides in the DayZ game folder. Both the server and the game instances of dayzdiag_x64 must have access to the mods that you are developing and any additional mods that you need to include at launch.  For this reason, I recommend that you use the DayZ game folder as both your game folder and your server folder. The default is setup in this way.
