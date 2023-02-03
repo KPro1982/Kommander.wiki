@@ -4,6 +4,9 @@ Kommander is laid out in a tabbed "wizard" format. When you first create a mod y
 
 ![image](https://user-images.githubusercontent.com/44187035/216222937-79044ea8-e471-4138-8cee-d089f9addf3f.png)
 
+## Help
+
+There are   ![image](https://user-images.githubusercontent.com/44187035/216504156-aaffa8cd-9385-42c8-a608-362c94ffc8f1.png)  buttons throughout the tool which will provide help for the various buttons, tools, and options.  There is also a help tab which contains help for specific frequently asked questions.
 
 ## Overview of Tabs
 
