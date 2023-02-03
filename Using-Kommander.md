@@ -14,11 +14,11 @@ Kommander is laid out in a tabbed "wizard" format. When you first create a mod y
 5. Tools Tab - Where you can use tools for archiving, logs, code generation, and more.
 6. Help Tab - Where you can find help for common issues.
 
-## Tabs
+# Tabs
 
-### Select Mod Tab
+## Select Mod Tab
 
-#### Mod List
+### Mod List
 
 Left-clicking on a mod name in the list panel will select that mod as the working mod. All of the tools will be set to work with this mod. Also an auto-archive will be created of that mod so that you can roll back any changes that you make during the session. Note that Kommander will ignore any folders that begin with an underscore character.
 
@@ -28,15 +28,15 @@ Right-clicking on a mod name will delete that mod.  Kommander will create an arc
 
 ![image](https://user-images.githubusercontent.com/44187035/216503154-4bee668b-2c24-4aaa-85ad-1b2db6b5d5dc.png)
 
-#### Create Mod
+### Create Mod
 
 The Create Mod button opens the Create Mod dialog which permits creation of a mod from Kommander's mod template.
 
-#### Convert Mod
+### Convert Mod
 
 The Convert Mod button adds a Kommander folder to an existing mod.
 
-#### Folder Settings 
+### Folder Settings 
 
 The Folder Settings button opens the Folder Settings Dialog which will allow you to change any of the folder locations.
 
