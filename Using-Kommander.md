@@ -8,7 +8,7 @@ Kommander is laid out in a tabbed "wizard" format. When you first create a mod y
 ## Overview of Tabs
 
 1. Select Mod Tab - Where you select an existing mod or create a new mod.
-2. Addons Tab - TWhere you select any additional mods to launch with your mod.
+2. Addons Tab - Where you select any additional mods to launch with your mod.
 3. Mod Settings Tab - Where you select the scripts, layout, and inputs folders. Used by Kommander's code generation features.
 4. Launch Tab - Where you Build, Launch Workbench, and Launch Server and Game
 5. Tools Tab - Where you can use tools for archiving, logs, code generation, and more.
